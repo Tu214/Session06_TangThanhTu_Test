@@ -1,12 +1,12 @@
 # Câu 1: Khởi động - Phân loại tình trạng hàng hóa
 
-Quantity_stock = int(input("nhập vào Số lượng tồn kho: "))
+quantity_stock = int(input("nhập vào Số lượng tồn kho: "))
 
-if Quantity_stock >= 50: 
+if quantity_stock >= 50: 
     print("Tình trạng: Hàng đầy kho")
-elif Quantity_stock >= 10 and Quantity_stock < 50:
+elif quantity_stock >= 10 and quantity_stock < 50:
     print("Tình trạng: Mức an toàn")
-elif Quantity_stock < 10:
+elif quantity_stock < 10:
     print("Tình trạng: Sắp hết hàng, cần báo cáo nhập thêm")
 
 # # Câu 2: Vận dụng - Thống kê hàng lỗi thu hồi
